@@ -2,6 +2,8 @@ name: Build APK
 on:
   push:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -18,7 +20,16 @@ jobs:
           gradle-version: 8.7
       - run: gradle assembleDebug --no-daemon
         working-directory: proj
+      - run: cp proj/app/build/outputs/apk/debug/app-debug.apk FlipClock.apk
       - uses: actions/upload-artifact@v4
         with:
           name: flip-clock-apk
-          path: proj/app/build/outputs/apk/debug/app-debug.apk
+          path: FlipClock.apk
+      # Public download page: every successful build is published as a GitHub Release
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ github.run_number }}
+          name: Flip Clock v${{ github.run_number }}
+          body: Download FlipClock.apk below, open it on your Android phone and tap Install.
+          files: FlipClock.apk
+          make_latest: true
