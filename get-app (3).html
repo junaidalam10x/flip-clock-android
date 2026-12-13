@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flip Clock – Android app</title>
+<meta name="description" content="Full-screen flip clock with a Pomodoro focus timer that blocks distracting apps.">
+<style>
+:root{color-scheme:dark light;--bg:#0b0b0e;--card:#16161b;--card2:#1d1d24;--t:#eee;--t2:#a8a8b3;--acc:#ffb000}
+@media(prefers-color-scheme:light){:root{--bg:#e9e9ee;--card:#fff;--card2:#f1f1f5;--t:#1b1b20;--t2:#5c5c68}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:24px 16px 48px;line-height:1.45}
+main{max-width:460px;margin:0 auto}
+.box{background:var(--card);border-radius:28px;padding:26px;margin-bottom:16px}
+.hero{text-align:center}
+.logo{width:96px;height:96px;border-radius:24px;margin:0 auto 14px;display:block}
+h1{margin:0 0 6px;font-size:28px}
+h2{margin:0 0 14px;font-size:19px}
+p{margin:0 0 18px;color:var(--t2)}
+a.btn{display:block;background:var(--acc);color:#000;font-weight:800;font-size:18px;text-decoration:none;padding:16px;border-radius:18px;text-align:center}
+.feat{display:grid;gap:10px}
+.f{display:flex;gap:12px;background:var(--card2);border-radius:16px;padding:12px 14px}
+.f i{font-style:normal;font-size:22px;line-height:1.2}
+.f b{display:block;font-size:15px}
+.f span{font-size:13.5px;color:var(--t2)}
+ol{padding-left:20px;margin:0} li{margin:8px 0;color:var(--t2);font-size:15px}
+.apps{display:grid;gap:10px}
+.app{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;background:var(--card2);border-radius:18px;padding:12px 14px}
+.app div{flex:1;min-width:0}
+.app b{display:block;font-size:16px}
+.app div span{font-size:13px;color:var(--t2);display:block}
+.app .ic{flex:none;width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:28px}
+.app em{font-style:normal;color:var(--acc);font-weight:700;font-size:13px;white-space:nowrap}
+small{display:block;text-align:center;color:var(--t2);opacity:.8;margin-top:8px;font-size:13px}
+</style></head><body><main>
+
+<div class="box hero">
+<img class="logo" src="icon-192.png" alt="">
+<h1>Flip Clock</h1>
+<p>A beautiful full-screen flip clock with a Pomodoro focus timer that keeps you away from distracting apps.</p>
+<a class="btn" href="https://github.com/junaidalam10x/flip-clock-android/releases/latest/download/FlipClock.apk">Download for Android</a>
+<small>Free · No ads · Works offline</small>
+</div>
+<div class="box">
+<h2>Install in 3 steps</h2>
+<ol>
+<li>Tap <b>Download</b> and open <b>FlipClock.apk</b> when it finishes.</li>
+<li>If Android asks, allow <b>Install unknown apps</b> for your browser, then tap <b>Install</b>.</li>
+<li>Open Flip Clock and follow the permission prompts to turn on app blocking.</li>
+</ol>
+<small>Android only. Updates install over the previous version.</small>
+</div>
+<div class="box">
+<h2>Key features</h2>
+<div class="feat">
+<div class="f"><i>🕰️</i><div><b>Real flip animation</b><span>Hours and minutes flip like a classic desk clock, with a mini flipping seconds counter.</span></div></div>
+<div class="f"><i>📱</i><div><b>Fits every phone</b><span>Fills the whole screen in portrait, left and right landscape. Only the clock rotates, the rest stays put.</span></div></div>
+<div class="f"><i>🍅</i><div><b>Pomodoro focus timer</b><span>25/5/15, 50/10/20 or 15/3/10 presets with focus, short break, long break and 4 sessions.</span></div></div>
+<div class="f"><i>🛡️</i><div><b>Blocks distracting apps</b><span>Pick social media or games. They stay blocked until your focus time ends, and a motivating message pulls you back to the clock.</span></div></div>
+<div class="f"><i>🔒</i><div><b>Locked focus</b><span>No pausing, resetting or skipping mid-session, so you really finish what you started.</span></div></div>
+<div class="f"><i>🎨</i><div><b>Make it yours</b><span>6 colours, 12/24 hour, date, seconds, and adjustable card transparency.</span></div></div>
+<div class="f"><i>🌗</i><div><b>Dark and light, automatically</b><span>Follows your phone's theme and switches instantly.</span></div></div>
+<div class="f"><i>🤏</i><div><b>Pinch to zoom</b><span>Resize the clock from 40% to 100% with two fingers.</span></div></div>
+<div class="f"><i>✨</i><div><b>Smooth, clean menu</b><span>A single centre button opens a menu that hides itself after 3 seconds, and the clock grows to fill the space.</span></div></div>
+</div>
+</div>
+<div class="box">
+<h2>Recommended for you</h2>
+<div class="apps">
+<a class="app" href="https://junaidalam10x.github.io/arrow-escape/"><span class="ic" style="background:linear-gradient(135deg,#6a5cff,#3a2fb8)">🏹</span><div><b>Arrow Escape</b><span>A free arrow-escape puzzle game. Play solo, race the clock, or play online co-op with a friend. Works offline.</span></div><em>↗</em></a>
+<a class="app" href="https://junaidalam10x.github.io/typewriter-app/"><span class="ic" style="background:linear-gradient(135deg,#f3d9e6,#d98fb3)">⌨️</span><div><b>Typewriter</b><span>A distraction-free typewriter writing app.</span></div><em>↗</em></a>
+<a class="app" href="https://junaidalam10x.github.io/my-calendar/"><span class="ic" style="background:linear-gradient(135deg,#5c6bff,#3b3fd8)">📅</span><div><b>My Calendar</b><span>A simple, clean calendar.</span></div><em>↗</em></a>
+</div>
+<small><a style="color:inherit" href="https://github.com/junaidalam10x">See all projects on GitHub</a></small>
+</div>
+
+</main></body></html>
